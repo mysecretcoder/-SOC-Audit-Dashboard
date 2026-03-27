@@ -1,0 +1,8 @@
+requests==2.31.0
+numpy>=1.24.0
+scikit-learn>=1.4.0
+torch>=2.0.0
+transformers>=4.35.0
+sentence-transformers>=2.7.0
+setuptools>=65.0.0
+flask>=2.3.0
